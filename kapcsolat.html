@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KávéSziget – Kapcsolat</title>
+    <link rel="stylesheet" href="./kave.css">
+</head>
+<body>
+
+    <header>
+        <a href="./index.html"><img src="./logo.png" alt="KávéSziget" title="KávéSziget" id="logo"></a>
+        <nav>
+            <a href="./kapcsolat.html" class="gomb">Kapcsolat</a>
+            <a href="./regisztracio.html" class="gomb">Regisztráció</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="urlapdoboz">
+            <h1>Kapcsolat</h1>
+            
+            <form action="#" method="post">
+                <label for="nev">Név</label>
+                <input type="text" id="nev" name="nev" required>
+
+                <label for="email">E-mail cím</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="targy">Tárgy</label>
+                <select id="targy" name="targy">
+                    <option value="rendeles">Rendelés</option>
+                    <option value="szallitas">Szállítás</option>
+                    <option value="kostolo">Kóstoló</option>
+                    <option value="egyeb">Egyéb</option>
+                </select>
+
+                <label for="uzenet">Üzenet (legfeljebb 500 karakter)</label>
+                <textarea id="uzenet" name="uzenet" maxlength="500" placeholder="Írd ide az üzeneted..." required rows="5" required></textarea>
+
+                <div class="jelolo">
+                    <input type="checkbox" id="hirlevel" name="hirlevel">
+                    <label for="hirlevel">Kérek hírlevelet</label>
+                </div>
+                
+                <button type="submit" class="gomb">Üzenet küldése</button>
+                <button type="reset" class="gomb masodlagos">Törlés</button>
+            </form>
+            <p>Még nem vagy törzsvendég? <a href="./regisztracio.html">Csatlakozz!</a></p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 KávéSziget – Minden jog fenntartva.</p>
+    </footer>
+    
+</body>
+</html>

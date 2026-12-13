@@ -1,0 +1,89 @@
+=== MINDEN OLDAL ===
+
+Menü:
+Kapcsolat
+Regisztráció
+
+Lábléc:
+© 2026 KávéSziget – Minden jog fenntartva.
+
+=== index.html ===
+
+Frissen pörkölve, neked!
+
+Kézműves kávék kis tételben pörkölve, egyenesen az otthonodba. Válogass a heti kínálatból, és csatlakozz a törzsvendégekhez!
+
+Csatlakozz most!
+
+A hét kávéi
+
+Akció
+Reggeli Lendület
+Karakteres, csokoládés ízvilág
+3 490 Ft
+
+Brazil Álom
+Lágy, mogyorós utóíz
+3 990 Ft
+
+Etióp Virág
+Gyümölcsös és könnyed
+4 590 Ft
+
+Esti Nyugalom
+Koffeinmentes keverék
+3 790 Ft
+
+Mit kapsz törzsvendégként?
+
+Minden tizedik kávé ajándék ; Ingyenes szállítás 10 000 Ft felett ; Kóstolómeghívók ; Mentett kedvenc rendelések
+
+Gyakori kérdések
+
+Mikor pörkölitek a kávét?
+Minden hétfőn és csütörtökön, így mindig friss árut küldünk.
+
+Mennyi idő a kiszállítás?
+A rendelés általában két munkanapon belül megérkezik.
+
+Kérhetem őrölve?
+Igen, a rendeléskor választhatsz szemes vagy őrölt kávét.
+
+=== kapcsolat.html ===
+
+Írj nekünk!
+
+Név
+E-mail cím
+Tárgy
+Rendelés
+Szállítás
+Kóstoló
+Egyéb
+Üzenet (legfeljebb 500 karakter)
+Írd ide az üzeneted...
+Kérek hírlevelet
+Üzenet küldése
+Törlés
+
+Még nem vagy törzsvendég? Csatlakozz!
+
+=== regisztracio.html ===
+
+Regisztráció
+
+Teljes név
+E-mail cím
+Születési dátum
+Irányítószám (4 számjegy)
+Jelszó (legalább 8 karakter)
+Jelszó újra
+Kedvenc kávéd
+Espresso
+Cappuccino
+Latte
+Hosszú kávé
+Elfogadom az adatkezelési tájékoztatót
+Fiók létrehozása
+
+Kérdésed van? Írj nekünk!
